@@ -1,0 +1,295 @@
+html{ font-size: 26px; 
+}
+* {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  
+  box-sizing: border-box;
+
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+main, .phrase{
+    display: flex;
+}
+#sendText, #deleteAll, .phrase{
+    border-width: 4px;
+    border-color: rgba(17, 17, 17, 1);
+    border-radius: 14px;
+    font: inherit;
+}
+
+main{
+    
+    flex-direction: column;
+    justify-content:space-around;
+    align-items: center;
+    width: 50%;
+    margin: 0 25% 0 25%;
+}
+
+main > *{
+    margin-top: 4vh;
+    margin-bottom: 4vh;
+}
+
+h1 {
+    margin: 6vh;
+    font-size: 2.5rem;
+    color: rgba(69, 32, 171, 1);
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 700;
+    font-style: normal;
+}
+
+
+.phrase{
+    width: 100%;
+    height: 8vh;
+    border-style: solid;
+    padding: 10px;
+    font-size: 1rem;
+}
+
+#textInput{
+    width: 77%;
+    font: inherit;
+    outline: none;
+}
+
+#sendText{
+    width: 23%;
+    background-color: black;
+    color:white;
+    cursor: pointer;
+
+
+}
+
+.tableContainer{
+    border-radius: 14px;
+    border-style: solid;
+    border-color: transparent;
+    border-width: 0;
+    overflow: hidden;
+    border-radius: 14px;
+    width: 100%;
+    
+}
+
+.vocabTable{
+    width: 100%;
+    border-collapse: collapse;
+    border-spacing: 0;
+    border: none;
+}
+
+tr{
+    height: 6vh;
+    width: 100%;
+}
+.hidden{
+    display: none;
+    
+}
+
+.newTr{
+    border-top: 2px solid black;
+}
+
+
+.count{
+    width: 5%;
+    padding: 0 1vw;
+    background-color: rgba(240, 240, 240, 1);
+    border-right: none;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.origin{
+    padding: 0 1vw;
+    background-color: rgba(240, 240, 240, 1);
+    border-right: 3px solid black;
+    border-left: none;
+    position: relative;
+}
+
+.result{
+    padding: 0 1vw;
+    background-color: rgba(217, 217, 217, 1);
+    position: relative;
+}
+
+.delete{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    background-color: rgba(217, 217, 217, 1);
+    height: inherit;
+    text-align: center;
+    vertical-align: middle;
+    cursor: pointer;
+
+}
+
+.deleteBtn, .fakeBtn{
+    width: 2vw;
+}
+
+#deleteAll{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 1%;
+    width: 16vw;
+    height: 7vh;
+    vertical-align: middle;
+    background-color: rgba(173, 173, 173, 1);
+    cursor: pointer;
+
+    
+}
+
+.tooltipRu{
+    z-index: 100;
+
+    position: absolute;
+    left: 35px;
+    bottom: 35px;
+    background-color: white;
+    padding: 7px;
+    border-radius: 14px;
+
+}
+
+.tooltipEng{
+    z-index: 100;
+
+    position: absolute;
+    right: 35px;
+    bottom: 35px;
+    background-color: white;
+    padding: 7px;
+    border-radius: 14px;
+
+}
+
+@media (max-width: 1600px){
+    html{ font-size: 18px; 
+    }
+
+    #sendText, #deleteAll, .phrase{
+        border-width: 4px;
+        border-color: rgba(17, 17, 17, 1);
+        border-radius: 12px;
+        font: inherit;
+    }
+    .phrase{
+    padding: 5px;
+    border-width: 3px;
+    }
+}
+
+@media (max-width: 920px){
+    html{ font-size: 18px; 
+    }
+    main{
+    width: 70%;
+    margin-left: 15%;
+    margin-right: 15%;
+    
+    }
+
+    .deleteBtn, .fakeBtn{
+    width: 4vw;
+    margin: 1vw;
+}
+
+    #deleteAll{
+   
+    width: 26vw;
+    height: 5vh;
+    }
+
+    .count{
+    padding: 0 2vw;
+}
+    .origin{
+    padding: 0 1vw;
+    border-right: 2px solid black;
+    border-left: none;
+    }
+
+    .result{
+    padding: 0 2vw;
+}
+}
+
+@media (max-width: 500px){
+  
+    #sendText, #deleteAll, .phrase{
+    border-width: 2px;
+    border-color: rgba(17, 17, 17, 1);
+    border-radius: 14px;
+    font: inherit;
+}
+.newTr{
+    border-top: 1px solid black;
+}
+    
+    main{
+    width: 94%;
+    margin-left: 3%;
+    margin-right: 3%;
+    }
+
+    h1{
+        font-size: 2rem;
+        margin-top: 3vh;
+
+    }
+    #textInput{
+    width: 77%;
+    font-size: 0.8rem;
+    }
+
+    #sendText{
+    width: 40%;
+    
+
+    }
+
+    .tableContainer, #deleteAll {
+    border-radius: 10px;
+    
+    }
+    .deleteBtn, .fakeBtn{
+    width: 6vw;
+    margin: 1vw;
+    }
+
+    #deleteAll{
+    width: 50vw;
+    height: 6vh;
+    }
+
+    .count{
+    padding: 0 3vw;
+    font-size: 0.8rem;
+    }
+    .origin{
+    padding: 0 1vw;
+    border-right: 2px solid black;
+    border-left: none;
+    }
+
+    .result{
+    padding: 0 3vw;
+    }
+
+}

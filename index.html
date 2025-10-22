@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+    <script src="index.js" defer></script>
+    <title>Транслит</title>
+</head>
+<body>
+    <main>
+        <h1>T.R.A.N.S.L.I.T</h1>
+        <form class="phrase">
+            <input type="text" placeholder="Начните вводить текст" id="textInput" autocomplete="off">
+            <button id="sendText">Добавить</button>
+        </form>
+        <div class="tableContainer">
+            <table class="vocabTable">
+                <tbody>
+                    <tr>
+                    <td class="count">1</td>
+                    <td class="origin">Привет👋</td>
+                    <td class="result">Privet👋</td>
+                    <td class="delete"><img src="icons/x.svg" alt='Кнопка "Удалить"' class="fakeBtn"></td>
+                </tr>
+                <tr class="hidden">
+                    <td class="count"></td>
+                    <td class="origin"><span class="tooltip">Исходный текст</span></td>
+                    <td class="result"><span class="tooltip" >Исходный текст</span></td>
+                    <td class="delete"><img src="icons/x.svg" alt='Кнопка "Удалить"' class="deleteBtn"></td>
+                </tr>
+                </tbody>               
+            </table>
+            
+
+            
+        </div>
+        
+        <button id="deleteAll"><img src="icons/x.svg" alt='Кнопка "Удалить"' class="deleteBtn">Очистить всё</button> 
+            
+        
+    </main>
+</body>
+
+</html>
